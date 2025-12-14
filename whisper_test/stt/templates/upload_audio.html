@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Загрузка аудио</title>
+</head>
+<body>
+    <h1>Загрузите аудио файл для транскрибации</h1>
+
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Транскрибировать</button>
+    </form>
+
+    <a href="{% url 'transcription_list' %}">Список транскрибаций</a>
+</body>
+</html>

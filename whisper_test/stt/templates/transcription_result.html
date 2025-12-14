@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Результат транскрибации</title>
+</head>
+<body>
+    <h1>Результат транскрибации</h1>
+
+    <p><strong>Язык:</strong> {{ transcription.language }}</p>
+    <p><strong>Время обработки:</strong> {{ transcription.processing_time|floatformat:2 }} сек.</p>
+
+    <h2>Транскрибация:</h2>
+    <textarea readonly style="width: 100%; height: 200px;">{{ transcription.transcription }}</textarea>
+
+    <br><br>
+    <a href="{% url 'upload_audio' %}">Загрузить еще</a>
+    <a href="{% url 'transcription_list' %}">Список транскрибаций</a>
+</body>
+</html>

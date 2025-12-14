@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+venv/
+.env
+/ffmpeg.exe
+/whisper_test/ffmpeg.exe
+/whisper_test/media/audio_files/
